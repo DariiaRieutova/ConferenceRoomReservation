@@ -15,13 +15,15 @@
 
     public class AddedService
     {
-        public long Id { get; set; }
+        public long AddedServiceId { get; set; }
 
         public string Name { get; set; }
 
         public decimal Price { get; set; }
 
         public List<ConferenceRoom> ConferenceRooms { get; set; }
+
+        public List<OrderService> OrderServices { get; set; } = new();
     }
 
     public class Order
@@ -81,6 +83,8 @@
         public string PhoneNumber { get; set; }
 
         public UserRole Role { get; set; }
+
+        public List<Order> Orders { get; set; } 
 
         public enum UserRole
         {
