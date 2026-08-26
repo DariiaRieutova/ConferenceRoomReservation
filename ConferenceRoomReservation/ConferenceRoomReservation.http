@@ -1,0 +1,6 @@
+@ConferenceRoomReservation_HostAddress = http://localhost:5202
+
+GET {{ConferenceRoomReservation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
