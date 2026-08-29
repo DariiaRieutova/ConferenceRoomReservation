@@ -8,7 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Controllers\" />
+    <Folder Include="API\Controllers\" />
+    <Folder Include="API\Services\" />
   </ItemGroup>
 
   <ItemGroup>
