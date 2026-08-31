@@ -1,7 +1,10 @@
 ﻿using ConferenceRoomReservation.Domain.DomainEntities;
 using ConferenceRoomReservation.Domain.Interfaces.Repositories;
 using ConferenceRoomReservation.Infrastructure.Data;
+using ConferenceRoomReservation.Infrastructure.Entities;
 using ConferenceRoomReservation.Infrastructure.Mappers;
+using Microsoft.EntityFrameworkCore;
+using static ConferenceRoomReservation.Domain.DomainEntities.OrderDomainEntity;
 
 namespace ConferenceRoomReservation.Infrastructure.Repositories
 {
@@ -40,6 +43,7 @@ namespace ConferenceRoomReservation.Infrastructure.Repositories
 
             return OrderMapper.MapToDomainEntity(createdOrderEntity.Entity);
         }
+
         public async Task<OrderDomainEntity?> GetOrderById(long id)
         {
             var orderEntity = await _context.Orders.FindAsync(id);
@@ -52,6 +56,21 @@ namespace ConferenceRoomReservation.Infrastructure.Repositories
             var orderDomainEntity = OrderMapper.MapToDomainEntity(orderEntity);
 
             return orderDomainEntity;
+        }
+        public async Task<IEnumerable<OrderDomainEntity>> GetAllOrders()
+        {
+            var orders = await _context.Orders.ToListAsync();
+
+            return orders.Select(OrderMapper.MapToDomainEntity);
+        }
+
+        public async Task<bool> HasOverlappingOrder(long conferenceRoomId, DateTime startTime, DateTime endTime)
+        {
+            return await _context.Orders.AnyAsync(order =>
+                order.ConferenceRoomId == conferenceRoomId &&
+                order.Status == Order.OrderStatus.Reserved &&
+                order.StartTime < endTime &&
+                order.EndTime > startTime);
         }
     }
 }

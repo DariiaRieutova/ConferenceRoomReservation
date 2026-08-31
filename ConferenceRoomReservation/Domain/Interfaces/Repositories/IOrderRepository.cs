@@ -9,5 +9,12 @@ namespace ConferenceRoomReservation.Domain.Interfaces.Repositories
         public Task<OrderDomainEntity?> GetOrderById(long id);
 
         public Task<OrderDomainEntity?> CancelOrder(long id);
+
+        public Task<IEnumerable<OrderDomainEntity>> GetAllOrders();
+
+        Task<bool> HasOverlappingOrder(
+                long conferenceRoomId,
+                DateTime startTime,
+                DateTime endTime);
     }
 }
