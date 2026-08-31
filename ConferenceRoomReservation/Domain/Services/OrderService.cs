@@ -123,7 +123,8 @@ namespace ConferenceRoomReservation.Domain.Services
                     .Select(service => new OrderServiceDomainEntity
                     {
                         AddedServiceId = service.Id,
-                        PriceAtBooking = service.Price
+                        PriceAtBooking = service.Price,
+                        NameAtBooking = service.Name
                     })
                     .ToList(),
                 Receipt = new OrderReceiptDomainEntity

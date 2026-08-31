@@ -8,6 +8,6 @@
 
         public decimal PriceAtBooking { get; set; }
 
-        public string NameAtBooking { get; set; }
+        public required string NameAtBooking { get; set; }
     }
 }

@@ -4,11 +4,11 @@
     {
         public long OrderId { get; set; }
 
-        public string UserName { get; set; }
+        public required string UserName { get; set; }
 
-        public string UserPhoneNumber { get; set; }
+        public required string UserPhoneNumber { get; set; }
 
-        public Order Order { get; set; }
+        public Order? Order { get; set; }
 
         public decimal TotalAmount { get; set; }
 
