@@ -1,6 +1,6 @@
 using ConferenceRoomReservation.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
-using ConferenceRoomReservation.Domain.Services;
+using ConferenceRoomReservation.API.Services;
 using ConferenceRoomReservation.Infrastructure.Repositories;
 using ConferenceRoomReservation.Domain.OrderDomain.Services;
 using ConferenceRoomReservation.Domain.OrderDomain.Contracts;

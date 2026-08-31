@@ -1,6 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.Services;
-
-namespace ConferenceRoomReservation.Domain.OrderDomain.Contracts
+﻿namespace ConferenceRoomReservation.Domain.OrderDomain.Contracts
 {
     public interface IRentalPriceCalculator
     {

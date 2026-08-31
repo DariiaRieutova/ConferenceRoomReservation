@@ -4,8 +4,9 @@ using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Entities;
 using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
 using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.RequestResponseModels.ConferenceRoom;
+using ConferenceRoomReservation.RequestResponseModels.AddedServices;
 
-namespace ConferenceRoomReservation.Domain.Services
+namespace ConferenceRoomReservation.API.Services
 {
     public class ConferenceRoomService : IConferenceRoomService
     {

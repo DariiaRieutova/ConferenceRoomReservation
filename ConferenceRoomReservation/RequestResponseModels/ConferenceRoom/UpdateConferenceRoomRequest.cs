@@ -1,5 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.RequestResponseModels.AddedServices;
+﻿using ConferenceRoomReservation.RequestResponseModels.AddedServices;
 
 namespace ConferenceRoomReservation.RequestResponseModels.ConferenceRoom
 {
@@ -7,7 +6,7 @@ namespace ConferenceRoomReservation.RequestResponseModels.ConferenceRoom
     {
         public long ConferenceRoomId { get; set; }
 
-        public string Name { get; set; }
+        public required string Name { get; set; }
 
         public int Capacity { get; set; }
 

@@ -1,10 +1,10 @@
-﻿using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Contracts;
+﻿using ConferenceRoomReservation.API.Services;
+using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Contracts;
 using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Entities;
-using ConferenceRoomReservation.Domain.DTO.ConferenceRoom;
 using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
 using ConferenceRoomReservation.Domain.OrderDomain.Entities;
-using ConferenceRoomReservation.Domain.Services;
 using ConferenceRoomReservation.RequestResponseModels.AddedServices;
+using ConferenceRoomReservation.RequestResponseModels.ConferenceRoom;
 using Moq;
 
 namespace ConferenceRoomReservation.Tests.Services

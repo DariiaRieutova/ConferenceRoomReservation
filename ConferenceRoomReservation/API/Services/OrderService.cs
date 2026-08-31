@@ -1,6 +1,5 @@
 ﻿using ConferenceRoomReservation.API.Contracts;
 using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Contracts;
-using ConferenceRoomReservation.Domain.DomainEntities;
 using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
 using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.Domain.UserDomain.Contracts;

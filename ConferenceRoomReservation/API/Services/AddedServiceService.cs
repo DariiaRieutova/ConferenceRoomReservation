@@ -1,6 +1,6 @@
 ﻿using ConferenceRoomReservation.API.Contracts;
-using ConferenceRoomReservation.Domain.DomainEntities;
 using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
+using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.RequestResponseModels.AddedServices;
 
 namespace ConferenceRoomReservation.API.Services
