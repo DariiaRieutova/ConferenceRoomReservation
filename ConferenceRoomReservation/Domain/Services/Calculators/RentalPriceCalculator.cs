@@ -59,9 +59,11 @@ namespace ConferenceRoomReservation.Domain.Services.Calculators
                 throw new ArgumentException("Booking cannot start before 06:00.");
             }
 
-            if (endTime.TimeOfDay > new TimeSpan(23, 0, 0)) //if the booking ends after 23:00, throw an exception
+            if (endTime.Date != startTime.Date ||
+                endTime.TimeOfDay > new TimeSpan(23, 0, 0))
             {
-                throw new ArgumentException("Booking cannot end after 23:00.");
+                throw new ArgumentException(
+                    "Booking must start and end on the same day and cannot end after 23:00.");
             }
 
             if (endTime - startTime < TimeSpan.FromHours(1))
