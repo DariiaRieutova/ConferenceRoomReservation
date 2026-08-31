@@ -72,6 +72,7 @@ The room rental price is calculated hour by hour, applying the appropriate multi
 
 The project follows a layered architecture with separation of responsibilities:
 
+```text
 ConferenceRoomReservation
 │
 ├── API
@@ -94,20 +95,23 @@ ConferenceRoomReservation
     ├── Repositories
     ├── DbContext
     └── Migrations
-Main architectural principles
+```
+
+### Main Architectural Principles
 
 The project uses:
 
-Separation of concerns
-Dependency Injection
-Repository Pattern
-DTOs
-Manual mapping
-Asynchronous database operations
-Domain-level business rules
-Soft deletion for persistent business entities
+* Separation of concerns
+* Dependency Injection
+* Repository Pattern
+* DTOs
+* Manual mapping
+* Asynchronous database operations
+* Domain-level business rules
+* Soft deletion for persistent business entities
 
 The architecture is intentionally separated so that business logic does not depend directly on the database implementation.
+
 
 ### Domain Layer
 
