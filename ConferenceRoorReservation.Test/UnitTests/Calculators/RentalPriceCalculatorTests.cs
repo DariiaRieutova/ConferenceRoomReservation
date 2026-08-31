@@ -1,4 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.Services.Calculators;
+﻿using ConferenceRoomReservation.Domain.OrderDomain.Services;
 
 namespace ConferenceRoomReservation.Test.UnitTests.Calculators
 {

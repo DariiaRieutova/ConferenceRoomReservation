@@ -1,5 +1,5 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.Domain.Interfaces.Repositories;
+﻿using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Contracts;
+using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Entities;
 using ConferenceRoomReservation.Infrastructure.Data;
 using ConferenceRoomReservation.Infrastructure.Entities;
 using ConferenceRoomReservation.Infrastructure.Mappers;

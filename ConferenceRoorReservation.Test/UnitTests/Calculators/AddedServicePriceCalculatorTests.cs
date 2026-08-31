@@ -1,5 +1,5 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.Domain.Services.Calculators;
+﻿using ConferenceRoomReservation.Domain.OrderDomain.Entities;
+using ConferenceRoomReservation.Domain.OrderDomain.Services;
 
 namespace ConferenceRoomReservation.Test.UnitTests.Calculators
 {
@@ -18,19 +18,19 @@ namespace ConferenceRoomReservation.Test.UnitTests.Calculators
             // Arrange
             var services = new List<AddedServiceDomainEntity>
             {
-                new()
+                new AddedServiceDomainEntity()
                 {
                     Id = 1,
                     Name = "Projector",
                     Price = 500
                 },
-                new()
+                new AddedServiceDomainEntity()
                 {
                     Id = 2,
                     Name = "Wi-Fi",
                     Price = 300
                 },
-                new()
+                new AddedServiceDomainEntity()
                 {
                     Id = 3,
                     Name = "Sound",
@@ -51,7 +51,7 @@ namespace ConferenceRoomReservation.Test.UnitTests.Calculators
             // Arrange
             var services = new List<AddedServiceDomainEntity>
             {
-                new()
+                new AddedServiceDomainEntity()
                 {
                     Id = 1,
                     Name = "Projector",
@@ -85,7 +85,7 @@ namespace ConferenceRoomReservation.Test.UnitTests.Calculators
             // Arrange
             var services = new List<AddedServiceDomainEntity>
             {
-                new()
+                new AddedServiceDomainEntity()
                 {
                     Id = 1,
                     Name = "Free Wi-Fi",

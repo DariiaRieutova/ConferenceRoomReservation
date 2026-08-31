@@ -1,5 +1,5 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.Domain.Interfaces.Repositories;
+﻿using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
+using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.Infrastructure.Data;
 using ConferenceRoomReservation.Infrastructure.Mappers;
 using Microsoft.EntityFrameworkCore;

@@ -1,4 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
+﻿using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.Infrastructure.Entities;
 
 namespace ConferenceRoomReservation.Infrastructure.Mappers

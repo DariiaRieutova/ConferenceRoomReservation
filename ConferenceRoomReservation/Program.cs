@@ -1,11 +1,13 @@
 using ConferenceRoomReservation.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
-using ConferenceRoomReservation.Domain.Interfaces.Repositories;
-using ConferenceRoomReservation.Domain.Interfaces.Services;
-using ConferenceRoomReservation.Domain.Interfaces.Services.Calculators;
 using ConferenceRoomReservation.Domain.Services;
-using ConferenceRoomReservation.Domain.Services.Calculators;
 using ConferenceRoomReservation.Infrastructure.Repositories;
+using ConferenceRoomReservation.Domain.OrderDomain.Services;
+using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
+using ConferenceRoomReservation.Domain.ConferenceRoomDomain.Contracts;
+using ConferenceRoomReservation.Domain.UserDomain.Contracts;
+using ConferenceRoomReservation.API.Contracts;
+using ConferenceRoomReservation.API.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

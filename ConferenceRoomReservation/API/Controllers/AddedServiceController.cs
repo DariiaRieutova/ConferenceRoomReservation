@@ -1,5 +1,5 @@
-﻿using ConferenceRoomReservation.Domain.DTO.AddedServices;
-using ConferenceRoomReservation.Domain.Interfaces.Services;
+﻿using ConferenceRoomReservation.API.Contracts;
+using ConferenceRoomReservation.RequestResponseModels.AddedServices;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ConferenceRoomReservation.API.Controllers

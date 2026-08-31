@@ -1,10 +1,10 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.Domain.Interfaces.Repositories;
+﻿using ConferenceRoomReservation.Domain.OrderDomain.Contracts;
+using ConferenceRoomReservation.Domain.OrderDomain.Entities;
 using ConferenceRoomReservation.Infrastructure.Data;
 using ConferenceRoomReservation.Infrastructure.Entities;
 using ConferenceRoomReservation.Infrastructure.Mappers;
 using Microsoft.EntityFrameworkCore;
-using static ConferenceRoomReservation.Domain.DomainEntities.OrderDomainEntity;
+using static ConferenceRoomReservation.Domain.OrderDomain.Entities.OrderDomainEntity;
 
 namespace ConferenceRoomReservation.Infrastructure.Repositories
 {
