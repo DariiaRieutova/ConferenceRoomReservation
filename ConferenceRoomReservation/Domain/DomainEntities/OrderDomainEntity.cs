@@ -4,9 +4,9 @@
     {
         public long Id { get; set; }
 
-        public long? ConferenceRoomId { get; set; }
+        public long ConferenceRoomId { get; set; }
 
-        public long? CustomerId { get; set; }
+        public long CustomerId { get; set; }
 
         public DateTime StartTime { get; set; }
 

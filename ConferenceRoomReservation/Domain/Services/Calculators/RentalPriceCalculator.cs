@@ -1,4 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.Interfaces.Services;
+﻿using ConferenceRoomReservation.Domain.Interfaces.Services.Calculators;
 
 namespace ConferenceRoomReservation.Domain.Services.Calculators
 {
