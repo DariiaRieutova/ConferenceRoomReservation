@@ -1,5 +1,4 @@
-﻿using ConferenceRoomReservation.Domain.DomainEntities;
-using ConferenceRoomReservation.Domain.DTO.ConferenceRoom;
+﻿using ConferenceRoomReservation.Domain.DTO.ConferenceRoom;
 
 namespace ConferenceRoomReservation.Domain.Interfaces.Services
 {
